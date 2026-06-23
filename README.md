@@ -1,5 +1,7 @@
 # Journal Code & Data — Patrinos PREPARE Evaluation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20808836.svg)](https://doi.org/10.5281/zenodo.20808836)
+
 **Publication:** *Comprehensive whole genome sequencing-based pharmacogenomics profiling* (Patrinou et al.)  
 **Authors:** Patrinou et al.  
 **Repository purpose:** FAIR-compliant code and reference data accompanying the Frontiers manuscript.
