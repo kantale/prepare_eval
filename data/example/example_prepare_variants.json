@@ -1,0 +1,52 @@
+[
+  {
+    "chr": "chr10",
+    "pos": 94761900,
+    "id": "rs12248560",
+    "ref": "C",
+    "alt": ["T"],
+    "filter": "PASS",
+    "genotype": ["C", "T"],
+    "CSQ_data": [
+      {
+        "Allele": "T",
+        "Consequence": "upstream_gene_variant",
+        "SYMBOL": "CYP2C19",
+        "Existing_variation": "rs12248560",
+        "rs_dbSNP": "rs12248560",
+        "MANE": "MANE_Select",
+        "MANE_SELECT": "ENST00000371321.9",
+        "TSL": "1",
+        "APPRIS": "P1",
+        "BIOTYPE": "protein_coding",
+        "gnomADg_NFE_AF": "0.22"
+      }
+    ]
+  },
+  {
+    "chr": "chr19",
+    "pos": 41016810,
+    "id": "rs3211371",
+    "ref": "C",
+    "alt": ["T"],
+    "filter": "PASS",
+    "genotype": ["C", "T"],
+    "CSQ_data": [
+      {
+        "Allele": "T",
+        "Consequence": "missense_variant",
+        "SYMBOL": "CYP2B6",
+        "Existing_variation": "rs3211371",
+        "rs_dbSNP": "rs3211371",
+        "MANE": "MANE_Select",
+        "MANE_SELECT": "ENST00000324071.10",
+        "TSL": "1",
+        "APPRIS": "P1",
+        "BIOTYPE": "protein_coding",
+        "HGVSc_VEP": "NM_000767.5:c.1459C>T",
+        "HGVSp_VEP": "NP_000758.1:p.Arg487Cys",
+        "gnomADg_NFE_AF": "0.1222"
+      }
+    ]
+  }
+]

@@ -1,0 +1,497 @@
+[
+    {
+        "Gene": "CYP1A2",
+        "Allele": "*1C",
+        "Major Nucleotide Variation": "-3860G>A",
+        "dbSNP RS ID": "rs2069514",
+        "Effect on Protein": "Regulatory",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP1A2",
+        "Allele": "*1F",
+        "Major Nucleotide Variation": "-163C>A",
+        "dbSNP RS ID": "rs762551",
+        "Effect on Protein": "Regulatory",
+        "Functional Status": "Higher inducibility",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2B6",
+        "Allele": "*5",
+        "Major Nucleotide Variation": "1459C>T",
+        "dbSNP RS ID": "rs3211371",
+        "Effect on Protein": "R487C",
+        "Functional Status": "Decreased",
+        "Source": "translation"
+    },
+    {
+        "Gene": "CYP2B6",
+        "Allele": "*6",
+        "Major Nucleotide Variation": "516G>T",
+        "dbSNP RS ID": "rs3745274",
+        "Effect on Protein": "Q172H",
+        "Functional Status": "Decreased or inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2B6",
+        "Allele": "*16",
+        "Major Nucleotide Variation": "785G>A",
+        "dbSNP RS ID": "rs2279343",
+        "Effect on Protein": "K252R",
+        "Functional Status": "Decreased or inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2B6",
+        "Allele": "*18",
+        "Major Nucleotide Variation": "983T>C",
+        "dbSNP RS ID": "rs28399499",
+        "Effect on Protein": "I328T",
+        "Functional Status": "Decreased or inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2C9",
+        "Allele": "*2",
+        "Major Nucleotide Variation": "430C>T",
+        "dbSNP RS ID": "rs1799853",
+        "Effect on Protein": "R144C",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2C9",
+        "Allele": "*3",
+        "Major Nucleotide Variation": "1075A>C",
+        "dbSNP RS ID": "rs1057910",
+        "Effect on Protein": "I359L",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2C9",
+        "Allele": "*5",
+        "Major Nucleotide Variation": "1081C>G",
+        "dbSNP RS ID": "rs28371686",
+        "Effect on Protein": "D360E",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2C9",
+        "Allele": "*8",
+        "Major Nucleotide Variation": "449G>A",
+        "dbSNP RS ID": "rs7900194",
+        "Effect on Protein": "R150H",
+        "Functional Status": "Increased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2C9",
+        "Allele": "*11",
+        "Major Nucleotide Variation": "1003C>T",
+        "dbSNP RS ID": "rs28371685",
+        "Effect on Protein": "R335W",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2C19",
+        "Allele": "*2",
+        "Major Nucleotide Variation": "19154G>A",
+        "dbSNP RS ID": "rs4244285",
+        "Effect on Protein": "Splicing defect / P227P",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2C19",
+        "Allele": "*3",
+        "Major Nucleotide Variation": "17948G>A",
+        "dbSNP RS ID": "rs4986893",
+        "Effect on Protein": "W212X",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2C19",
+        "Allele": "*4A/B",
+        "Major Nucleotide Variation": "1A>G",
+        "dbSNP RS ID": "rs28399504",
+        "Effect on Protein": "M1V",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2C19",
+        "Allele": "*5",
+        "Major Nucleotide Variation": "90033C>T",
+        "dbSNP RS ID": "rs56337013",
+        "Effect on Protein": "R433W",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2C19",
+        "Allele": "*6",
+        "Major Nucleotide Variation": "12748G>A",
+        "dbSNP RS ID": "rs72552267",
+        "Effect on Protein": "R132Q",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2C19",
+        "Allele": "*7",
+        "Major Nucleotide Variation": "19294T>A",
+        "dbSNP RS ID": "rs72558186",
+        "Effect on Protein": "Splicing defect",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2C19",
+        "Allele": "*8",
+        "Major Nucleotide Variation": "12711T>C",
+        "dbSNP RS ID": "rs41291556",
+        "Effect on Protein": "W120R",
+        "Functional Status": "Inactive or decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2C19",
+        "Allele": "*9",
+        "Major Nucleotide Variation": "12784G>A",
+        "dbSNP RS ID": "rs17884712",
+        "Effect on Protein": "R144H",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2C19",
+        "Allele": "*10",
+        "Major Nucleotide Variation": "19153C>T",
+        "dbSNP RS ID": "rs6413438",
+        "Effect on Protein": "P227L",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2C19",
+        "Allele": "*17",
+        "Major Nucleotide Variation": "-806C>T",
+        "dbSNP RS ID": "rs12248560",
+        "Effect on Protein": "Regulatory",
+        "Functional Status": "Increased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2D6",
+        "Allele": "*xN",
+        "Major Nucleotide Variation": "Gene duplication/multiplication",
+        "dbSNP RS ID": "\u2014",
+        "Effect on Protein": "Increased copy number",
+        "Functional Status": "Increased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2D6",
+        "Allele": "*3",
+        "Major Nucleotide Variation": "2549delA",
+        "dbSNP RS ID": "rs35742686",
+        "Effect on Protein": "Frameshift",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2D6",
+        "Allele": "*4",
+        "Major Nucleotide Variation": "1846G>A",
+        "dbSNP RS ID": "rs3892097",
+        "Effect on Protein": "Splicing defect",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2D6",
+        "Allele": "*5",
+        "Major Nucleotide Variation": "Gene deletion",
+        "dbSNP RS ID": "\u2014",
+        "Effect on Protein": "Gene deletion",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2D6",
+        "Allele": "*6",
+        "Major Nucleotide Variation": "1707delT",
+        "dbSNP RS ID": "rs5030655",
+        "Effect on Protein": "Frameshift",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2D6",
+        "Allele": "*8",
+        "Major Nucleotide Variation": "1758G>T",
+        "dbSNP RS ID": "rs5030865",
+        "Effect on Protein": "G169X",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2D6",
+        "Allele": "*9",
+        "Major Nucleotide Variation": "2615delAAG",
+        "dbSNP RS ID": "rs5030656",
+        "Effect on Protein": "K281 deletion",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2D6",
+        "Allele": "*10",
+        "Major Nucleotide Variation": "100C>T",
+        "dbSNP RS ID": "rs1065852",
+        "Effect on Protein": "P34S",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2D6",
+        "Allele": "*14A/B",
+        "Major Nucleotide Variation": "1758G>A",
+        "dbSNP RS ID": "rs5030865",
+        "Effect on Protein": "G169R",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2D6",
+        "Allele": "*17",
+        "Major Nucleotide Variation": "1023C>T",
+        "dbSNP RS ID": "rs28371706",
+        "Effect on Protein": "T107I",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2D6",
+        "Allele": "*29",
+        "Major Nucleotide Variation": "1659G>A; 1661G>C",
+        "dbSNP RS ID": "rs61736512",
+        "Effect on Protein": "V136I",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2D6",
+        "Allele": "*29",
+        "Major Nucleotide Variation": "3183G>A",
+        "dbSNP RS ID": "rs59421388",
+        "Effect on Protein": "V338M",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP2D6",
+        "Allele": "*41",
+        "Major Nucleotide Variation": "2988G>A",
+        "dbSNP RS ID": "rs28371725",
+        "Effect on Protein": "Splicing defect",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP3A5",
+        "Allele": "*3",
+        "Major Nucleotide Variation": "6986A>G",
+        "dbSNP RS ID": "rs776746",
+        "Effect on Protein": "Splice defect",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP3A5",
+        "Allele": "*6",
+        "Major Nucleotide Variation": "14690G>A",
+        "dbSNP RS ID": "rs10264272",
+        "Effect on Protein": "Splice defect",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "CYP3A5",
+        "Allele": "*7",
+        "Major Nucleotide Variation": "27131_27132insT",
+        "dbSNP RS ID": "rs41303343",
+        "Effect on Protein": "Frameshift (346insT)",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "DPYD",
+        "Allele": "*2A",
+        "Major Nucleotide Variation": "IVS14+1G>A (1905+1G>A)",
+        "dbSNP RS ID": "rs3918290",
+        "Effect on Protein": "Splice defect",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "DPYD",
+        "Allele": "*13",
+        "Major Nucleotide Variation": "1679T>G",
+        "dbSNP RS ID": "rs55886062",
+        "Effect on Protein": "I560S",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "DPYD",
+        "Allele": "\u2014",
+        "Major Nucleotide Variation": "2846A>T",
+        "dbSNP RS ID": "rs67376798",
+        "Effect on Protein": "D949V",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "DPYD",
+        "Allele": "\u2014",
+        "Major Nucleotide Variation": "1236G>A",
+        "dbSNP RS ID": "rs56038477",
+        "Effect on Protein": "E412E",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "FVL (Factor V)",
+        "Allele": "\u2014",
+        "Major Nucleotide Variation": "1691G>A",
+        "dbSNP RS ID": "rs6025",
+        "Effect on Protein": "A506G",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "HLA-A",
+        "Allele": "*3101",
+        "Major Nucleotide Variation": "T>A",
+        "dbSNP RS ID": "rs1061235",
+        "Effect on Protein": "Tagging SNP for HLA-A*31:01",
+        "Functional Status": "Drug hypersensitivity risk",
+        "Source": "Translation"
+    },
+    {
+        "Gene": "HLA-A",
+        "Allele": "*3101",
+        "Major Nucleotide Variation": "C>T",
+        "dbSNP RS ID": "rs1633021",
+        "Effect on Protein": "Tagging SNP for HLA-A*31:01",
+        "Functional Status": "Drug hypersensitivity risk",
+        "Source": "Translation"
+    },
+    {
+        "Gene": "HLA-B",
+        "Allele": "*5701",
+        "Major Nucleotide Variation": "\u2014",
+        "dbSNP RS ID": "rs2395029",
+        "Effect on Protein": "Tagging SNP for HLA-B*5701",
+        "Functional Status": "Hypersensitivity risk",
+        "Source": "S2"
+    },
+    {
+        "Gene": "HLA-B",
+        "Allele": "*1502",
+        "Major Nucleotide Variation": "G>C",
+        "dbSNP RS ID": "rs3909184",
+        "Effect on Protein": "Tagging SNP for HLA-B*15:02",
+        "Functional Status": "Drug hypersensitivity risk",
+        "Source": "Translation"
+    },
+    {
+        "Gene": "HLA-B",
+        "Allele": "*1502",
+        "Major Nucleotide Variation": "G>A",
+        "dbSNP RS ID": "rs2844682",
+        "Effect on Protein": "Tagging SNP for HLA-B*15:02",
+        "Functional Status": "Drug hypersensitivity risk",
+        "Source": "Translation"
+    },
+    {
+        "Gene": "SLCO1B1",
+        "Allele": "*5/*15/*17",
+        "Major Nucleotide Variation": "521T>C",
+        "dbSNP RS ID": "rs4149056",
+        "Effect on Protein": "V174A",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "TPMT",
+        "Allele": "*2",
+        "Major Nucleotide Variation": "238G>C",
+        "dbSNP RS ID": "rs1800462",
+        "Effect on Protein": "A80P",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "TPMT",
+        "Allele": "*3B",
+        "Major Nucleotide Variation": "460G>A",
+        "dbSNP RS ID": "rs1800460",
+        "Effect on Protein": "A154T",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "TPMT",
+        "Allele": "*3C",
+        "Major Nucleotide Variation": "719A>G",
+        "dbSNP RS ID": "rs1142345",
+        "Effect on Protein": "Y240C",
+        "Functional Status": "Inactive",
+        "Source": "S2"
+    },
+    {
+        "Gene": "UGT1A1",
+        "Allele": "*6",
+        "Major Nucleotide Variation": "211G>A",
+        "dbSNP RS ID": "rs4148323",
+        "Effect on Protein": "G71R",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "UGT1A1",
+        "Allele": "*27",
+        "Major Nucleotide Variation": "686C>A",
+        "dbSNP RS ID": "rs35350960",
+        "Effect on Protein": "P229Q",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "UGT1A1",
+        "Allele": "*28/*37",
+        "Major Nucleotide Variation": "A(TA)6TAA>A(TA)7TAA / A(TA)8TAA",
+        "dbSNP RS ID": "rs8175347",
+        "Effect on Protein": "Promoter TA repeat expansion",
+        "Functional Status": "Decreased",
+        "Source": "S2"
+    },
+    {
+        "Gene": "VKORC1",
+        "Allele": "\u2014",
+        "Major Nucleotide Variation": "1173C>T (C6484T)",
+        "dbSNP RS ID": "rs9934438",
+        "Effect on Protein": "Regulatory",
+        "Functional Status": "Increased sensitivity",
+        "Source": "S2"
+    }
+]

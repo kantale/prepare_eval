@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+output/
+reference/
+annotation/
+annotation_cache/
+results_sarek/
+results_pypgx/
+results_hla/
+.nextflow/
+work/

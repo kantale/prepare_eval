@@ -1,0 +1,23 @@
+{
+  "samples": {
+    "SAMPLE_ID_1": {
+      "label": "M/55",
+      "prepare_report_tsv": "output/SAMPLE_ID_1/SAMPLE_ID_1.prepare_panel.tsv",
+      "prepare_gene_tsv": "output/SAMPLE_ID_1/SAMPLE_ID_1.prepare_genes_nofilter.tsv",
+      "pypgx_gene_tsv": "output/SAMPLE_ID_1/SAMPLE_ID_1.pypgx_genes_nofilter.tsv"
+    },
+    "SAMPLE_ID_2": {
+      "label": "F/54",
+      "prepare_report_tsv": "output/SAMPLE_ID_2/SAMPLE_ID_2.prepare_panel.tsv",
+      "prepare_gene_tsv": "output/SAMPLE_ID_2/SAMPLE_ID_2.prepare_genes_nofilter.tsv",
+      "pypgx_gene_tsv": "output/SAMPLE_ID_2/SAMPLE_ID_2.pypgx_genes_nofilter.tsv"
+    },
+    "SAMPLE_ID_3": {
+      "label": "F/22",
+      "prepare_report_tsv": "output/SAMPLE_ID_3/SAMPLE_ID_3.prepare_panel.tsv",
+      "prepare_gene_tsv": "output/SAMPLE_ID_3/SAMPLE_ID_3.prepare_genes_nofilter.tsv",
+      "pypgx_gene_tsv": "output/SAMPLE_ID_3/SAMPLE_ID_3.pypgx_genes_nofilter.tsv"
+    }
+  },
+  "notes": "Replace SAMPLE_ID_* with your anonymized sample identifiers. Labels match Patrinou et al. manuscript Table 4."
+}
